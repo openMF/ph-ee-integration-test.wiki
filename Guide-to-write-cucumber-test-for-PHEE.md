@@ -90,3 +90,9 @@ task cucumberCli() {
 }
 ```
 Where the `--glue` arg is for defining the package which contains the step definitions. And the last arg is the path which contains all the feature file. After making this configuration run the command `./gradlew cucumberCli` in terminal to make sure the newly added tasks is working.
+
+## FAQs
+1. How to make step def reusable?
+2. Order of execution of feature/steps?
+3. Calling a scenario from another feature?
+4. How cucumber picks feature file? How to configure the location of feature file?
